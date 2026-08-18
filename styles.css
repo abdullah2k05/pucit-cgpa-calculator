@@ -390,6 +390,16 @@ h1 {
   font-weight: 500;
 }
 
+.app-footer a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.app-footer a:hover {
+  color: var(--text);
+}
+
 /* Updated footer social links to align better */
 .footer-social-links {
   margin-top: 0;
